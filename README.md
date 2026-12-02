@@ -2,9 +2,9 @@
 
 A real-time, AI-assisted classroom quiz platform built with the MERN stack and Socket.io.
 
-- **Live Demo:** `https://your-deployed-client-url.vercel.app` *(placeholder)*
-- **Demo Teacher Account:** `teacher@example.com` / `password123` *(placeholder)*
-- **Demo Student Account:** `student@example.com` / `password123` *(placeholder)*
+- **Live Demo:** `https://quizarenaa.vercel.app` 
+- **Demo Teacher Account:** `teacher@example.com` / `password123` 
+- **Demo Student Account:** `student@example.com` / `password123` 
 
 ---
 
